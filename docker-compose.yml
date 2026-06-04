@@ -1,0 +1,9 @@
+version: "3.8"
+services:
+  agent:
+    build: .
+    environment:
+      TELEGRAM_TOKEN: "YOUR_TELEGRAM_BOT_TOKEN"
+      TELEGRAM_CHAT_ID: "CHAT_ID_OR_USERNAME"
+    ports:
+      - "8000:8000"
